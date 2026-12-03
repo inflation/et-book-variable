@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cedilla" format="2">
+  <advance width="721"/>
+  <unicode hex="00B8"/>
+  <outline>
+    <contour>
+      <point x="449.582" y="-186.171" type="curve" smooth="yes"/>
+      <point x="449.582" y="-112.891"/>
+      <point x="411.952" y="-51.494"/>
+      <point x="340.653" y="-31.689" type="curve"/>
+      <point x="348.575" y="-15.844"/>
+      <point x="358.478" y="0.0"/>
+      <point x="366.4" y="15.844" type="curve"/>
+      <point x="295.1" y="15.844" type="line"/>
+      <point x="291.139" y="9.903" type="line"/>
+      <point x="223.801" y="-124.774" type="line"/>
+      <point x="221.82" y="-124.774" type="line"/>
+      <point x="215.879" y="-140.618"/>
+      <point x="221.82" y="-160.424"/>
+      <point x="245.587" y="-164.385" type="curve"/>
+      <point x="303.022" y="-170.326"/>
+      <point x="320.847" y="-192.112"/>
+      <point x="320.847" y="-227.762" type="curve" smooth="yes"/>
+      <point x="320.847" y="-297.081"/>
+      <point x="265.392" y="-338.672"/>
+      <point x="150.521" y="-338.672" type="curve" smooth="yes"/>
+      <point x="138.638" y="-338.672"/>
+      <point x="130.716" y="-338.672"/>
+      <point x="106.949" y="-336.692" type="curve"/>
+      <point x="104.969" y="-336.692" type="line"/>
+      <point x="102.988" y="-338.672" type="line"/>
+      <point x="95.066" y="-340.653"/>
+      <point x="81.202" y="-348.575"/>
+      <point x="79.222" y="-366.4" type="curve"/>
+      <point x="71.299" y="-388.186"/>
+      <point x="95.066" y="-400.069"/>
+      <point x="102.988" y="-404.03" type="curve"/>
+      <point x="104.969" y="-406.01" type="line"/>
+      <point x="106.289" y="-406.01"/>
+      <point x="107.609" y="-406.01"/>
+      <point x="108.93" y="-406.01" type="curve"/>
+      <point x="138.638" y="-407.991"/>
+      <point x="142.599" y="-407.991"/>
+      <point x="154.482" y="-407.991" type="curve" smooth="yes"/>
+      <point x="332.731" y="-407.991"/>
+      <point x="449.582" y="-326.789"/>
+    </contour>
+  </outline>
+</glyph>

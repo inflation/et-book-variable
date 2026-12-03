@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="grave" format="2">
+  <advance width="759"/>
+  <unicode hex="0060"/>
+  <outline>
+    <contour>
+      <point x="499.486" y="1011.065" type="curve"/>
+      <point x="478.289" y="1095.033"/>
+      <point x="435.583" y="1243.492"/>
+      <point x="401.669" y="1331.556" type="curve"/>
+      <point x="386.831" y="1352.036"/>
+      <point x="369.204" y="1357.084"/>
+      <point x="350.127" y="1357.084" type="curve"/>
+      <point x="197.51" y="1355.036" type="line"/>
+      <point x="172.074" y="1355.036"/>
+      <point x="137.985" y="1308.49"/>
+      <point x="159.182" y="1283.914" type="curve"/>
+      <point x="246.089" y="1195.85"/>
+      <point x="360.55" y="1060.673"/>
+      <point x="426.26" y="980.801" type="curve"/>
+      <point x="447.457" y="960.321"/>
+      <point x="501.606" y="974.201"/>
+    </contour>
+  </outline>
+</glyph>

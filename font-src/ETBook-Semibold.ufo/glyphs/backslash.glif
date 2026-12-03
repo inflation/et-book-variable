@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="backslash" format="2">
+  <advance width="980"/>
+  <unicode hex="005C"/>
+  <outline>
+    <contour>
+      <point x="890.88" y="32.768" type="curve"/>
+      <point x="256.0" y="1343.488" type="line" smooth="yes"/>
+      <point x="235.52" y="1384.448"/>
+      <point x="229.376" y="1380.352"/>
+      <point x="192.512" y="1380.352" type="curve" smooth="yes"/>
+      <point x="151.552" y="1380.352" type="line" smooth="yes"/>
+      <point x="118.784" y="1380.352"/>
+      <point x="65.536" y="1370.112"/>
+      <point x="83.968" y="1333.248" type="curve" smooth="yes"/>
+      <point x="729.088" y="0.0" type="line" smooth="yes"/>
+      <point x="741.376" y="-26.624"/>
+      <point x="749.568" y="-43.008"/>
+      <point x="784.384" y="-38.912" type="curve" smooth="yes"/>
+      <point x="866.304" y="-28.672" type="line" smooth="yes"/>
+      <point x="915.456" y="-22.528"/>
+      <point x="903.168" y="12.288"/>
+    </contour>
+  </outline>
+</glyph>

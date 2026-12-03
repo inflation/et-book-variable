@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="400" maximum="700" default="400">
+      <map input="400" output="400"/>
+      <map input="600" output="550"/>
+      <map input="700" output="700"/>
+    </axis>
+    <axis tag="opsz" name="Optical Size" minimum="12.375" maximum="36" default="15.75"/>
+  </axes>
+  <sources>
+    <source filename="ETBook-Italic.ufo" name="Italic" familyname="ET Book Variable" stylename="Italic">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Optical Size" xvalue="15.75"/>
+      </location>
+    </source>
+    <source filename="ETBook-BoldItalic.ufo" name="Bold Italic" familyname="ET Book Variable" stylename="Bold Italic">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+        <dimension name="Optical Size" xvalue="15.75"/>
+      </location>
+    </source>
+    <source filename="ETBook-Italic.ufo" name="Italic Sidenote" familyname="ET Book Variable" stylename="Italic" layer="Sidenote">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Optical Size" xvalue="12.375"/>
+      </location>
+    </source>
+    <source filename="ETBook-Italic.ufo" name="Italic Heading" familyname="ET Book Variable" stylename="Italic" layer="Heading">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Optical Size" xvalue="36"/>
+      </location>
+    </source>
+    <source filename="ETBook-BoldItalic.ufo" name="Bold Italic Sidenote" familyname="ET Book Variable" stylename="Bold Italic" layer="Sidenote">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+        <dimension name="Optical Size" xvalue="12.375"/>
+      </location>
+    </source>
+    <source filename="ETBook-BoldItalic.ufo" name="Bold Italic Heading" familyname="ET Book Variable" stylename="Bold Italic" layer="Heading">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+        <dimension name="Optical Size" xvalue="36"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance name="ET Book Variable Italic" familyname="ET Book Variable" stylename="Italic">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Optical Size" xvalue="15.75"/>
+      </location>
+    </instance>
+    <instance name="ET Book Variable Semibold Italic" familyname="ET Book Variable" stylename="Semibold Italic">
+      <location>
+        <dimension name="Weight" xvalue="550"/>
+        <dimension name="Optical Size" xvalue="15.75"/>
+      </location>
+    </instance>
+    <instance name="ET Book Variable Bold Italic" familyname="ET Book Variable" stylename="Bold Italic">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+        <dimension name="Optical Size" xvalue="15.75"/>
+      </location>
+    </instance>
+    <instance name="ET Book Variable Note Italic" familyname="ET Book Variable" stylename="Note Italic">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Optical Size" xvalue="12.375"/>
+      </location>
+    </instance>
+    <instance name="ET Book Variable Title Italic" familyname="ET Book Variable" stylename="Title Italic">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Optical Size" xvalue="36"/>
+      </location>
+    </instance>
+    <instance name="ET Book Variable Note Semibold Italic" familyname="ET Book Variable" stylename="Note Semibold Italic">
+      <location>
+        <dimension name="Weight" xvalue="550"/>
+        <dimension name="Optical Size" xvalue="12.375"/>
+      </location>
+    </instance>
+    <instance name="ET Book Variable Title Semibold Italic" familyname="ET Book Variable" stylename="Title Semibold Italic">
+      <location>
+        <dimension name="Weight" xvalue="550"/>
+        <dimension name="Optical Size" xvalue="36"/>
+      </location>
+    </instance>
+    <instance name="ET Book Variable Note Bold Italic" familyname="ET Book Variable" stylename="Note Bold Italic">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+        <dimension name="Optical Size" xvalue="12.375"/>
+      </location>
+    </instance>
+    <instance name="ET Book Variable Title Bold Italic" familyname="ET Book Variable" stylename="Title Bold Italic">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+        <dimension name="Optical Size" xvalue="36"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>

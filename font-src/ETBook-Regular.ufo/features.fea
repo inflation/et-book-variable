@@ -1,0 +1,6 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+@lining = [zero one two three four five six seven eight nine];
+@oldstyle = [zero.onum one.onum two.onum three.onum four.onum five.onum six.onum seven.onum eight.onum nine.onum];
+feature onum { sub @lining by @oldstyle; } onum;
+feature lnum { sub @oldstyle by @lining; } lnum;

@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="endash" format="2">
+  <advance width="1317"/>
+  <unicode hex="2013"/>
+  <outline>
+    <contour>
+      <point x="1206.148" y="467.407" type="line" smooth="yes"/>
+      <point x="1206.148" y="485.232"/>
+      <point x="1188.323" y="507.018"/>
+      <point x="1164.557" y="507.018" type="curve" smooth="yes"/>
+      <point x="830.506" y="507.018"/>
+      <point x="496.455" y="507.018"/>
+      <point x="162.404" y="507.018" type="curve"/>
+      <point x="162.404" y="505.037" type="line"/>
+      <point x="152.501" y="503.057"/>
+      <point x="126.754" y="473.349"/>
+      <point x="126.754" y="473.349" type="curve"/>
+      <point x="120.813" y="411.952" type="line" smooth="yes"/>
+      <point x="118.832" y="396.108"/>
+      <point x="124.774" y="370.361"/>
+      <point x="154.482" y="370.361" type="curve" smooth="yes"/>
+      <point x="487.873" y="370.361"/>
+      <point x="821.263" y="370.361"/>
+      <point x="1154.654" y="370.361" type="curve" smooth="yes"/>
+      <point x="1174.46" y="370.361"/>
+      <point x="1196.246" y="376.302"/>
+      <point x="1200.207" y="400.069" type="curve"/>
+      <point x="1206.148" y="465.427" type="line"/>
+    </contour>
+  </outline>
+</glyph>

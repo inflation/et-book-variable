@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>ascender</key>
+    <integer>1821</integer>
+    <key>capHeight</key>
+    <integer>1323</integer>
+    <key>copyright</key>
+    <string>ETBembo designed for Edward Tufte / Graphics Press Copyright (c) 2002 Dmitry Krasny / Deka Design
+ETBook Copyright (c) 2015 Dmitry Krasny, Bonnie Scranton, Edward Tufte.
+Cardo Italic Copyright (c) 2002-2011 David J. Perry
+XETBook Copyright (c) 2019 Daniel Benjamin Miller
+ETbb Copyright (c) 2020-2023 Michael Sharpe</string>
+    <key>descender</key>
+    <integer>-628</integer>
+    <key>familyName</key>
+    <string>ET Book Variable</string>
+    <key>italicAngle</key>
+    <integer>-12</integer>
+    <key>openTypeHeadCreated</key>
+    <string>2015/09/01 00:00:00</string>
+    <key>openTypeHheaAscender</key>
+    <integer>1821</integer>
+    <key>openTypeHheaCaretSlopeRise</key>
+    <integer>1000</integer>
+    <key>openTypeHheaCaretSlopeRun</key>
+    <integer>213</integer>
+    <key>openTypeHheaDescender</key>
+    <integer>-628</integer>
+    <key>openTypeHheaLineGap</key>
+    <integer>0</integer>
+    <key>openTypeNameDesigner</key>
+    <string>Dmitry Krasny, Bonnie Scranton, Edward Tufte; ETbb adaptations by Daniel Benjamin Miller and Michael Sharpe</string>
+    <key>openTypeNameLicense</key>
+    <string>Licensed under the SIL Open Font License, Version 1.1. See OFL.txt and the accompanying upstream MIT notices.</string>
+    <key>openTypeNameLicenseURL</key>
+    <string>https://openfontlicense.org/</string>
+    <key>openTypeOS2Panose</key>
+    <array>
+      <integer>2</integer>
+      <integer>0</integer>
+      <integer>5</integer>
+      <integer>3</integer>
+      <integer>0</integer>
+      <integer>0</integer>
+      <integer>0</integer>
+      <integer>0</integer>
+      <integer>0</integer>
+      <integer>0</integer>
+    </array>
+    <key>openTypeOS2Selection</key>
+    <array/>
+    <key>openTypeOS2StrikeoutPosition</key>
+    <integer>528</integer>
+    <key>openTypeOS2StrikeoutSize</key>
+    <integer>100</integer>
+    <key>openTypeOS2SubscriptXOffset</key>
+    <integer>0</integer>
+    <key>openTypeOS2SubscriptXSize</key>
+    <integer>1331</integer>
+    <key>openTypeOS2SubscriptYOffset</key>
+    <integer>287</integer>
+    <key>openTypeOS2SubscriptYSize</key>
+    <integer>1434</integer>
+    <key>openTypeOS2SuperscriptXOffset</key>
+    <integer>0</integer>
+    <key>openTypeOS2SuperscriptXSize</key>
+    <integer>1331</integer>
+    <key>openTypeOS2SuperscriptYOffset</key>
+    <integer>983</integer>
+    <key>openTypeOS2SuperscriptYSize</key>
+    <integer>1434</integer>
+    <key>openTypeOS2Type</key>
+    <array/>
+    <key>openTypeOS2TypoAscender</key>
+    <integer>1821</integer>
+    <key>openTypeOS2TypoDescender</key>
+    <integer>-628</integer>
+    <key>openTypeOS2TypoLineGap</key>
+    <integer>0</integer>
+    <key>openTypeOS2VendorID</key>
+    <string>NONE</string>
+    <key>openTypeOS2WeightClass</key>
+    <integer>400</integer>
+    <key>openTypeOS2WinAscent</key>
+    <integer>1821</integer>
+    <key>openTypeOS2WinDescent</key>
+    <integer>628</integer>
+    <key>postscriptUnderlinePosition</key>
+    <integer>-278</integer>
+    <key>postscriptUnderlineThickness</key>
+    <integer>102</integer>
+    <key>styleMapFamilyName</key>
+    <string>ET Book Variable</string>
+    <key>styleMapStyleName</key>
+    <string>italic</string>
+    <key>styleName</key>
+    <string>Italic</string>
+    <key>unitsPerEm</key>
+    <integer>2048</integer>
+    <key>versionMajor</key>
+    <integer>1</integer>
+    <key>versionMinor</key>
+    <integer>0</integer>
+    <key>xHeight</key>
+    <integer>879</integer>
+  </dict>
+</plist>

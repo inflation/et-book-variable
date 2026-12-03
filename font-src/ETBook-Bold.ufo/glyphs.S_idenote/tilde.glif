@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tilde" format="2">
+  <advance width="761"/>
+  <unicode hex="02DC"/>
+  <outline>
+    <contour>
+      <point x="736.911" y="1200.128" type="curve" smooth="yes"/>
+      <point x="736.911" y="1206.272"/>
+      <point x="736.829" y="1216.761"/>
+      <point x="732.589" y="1229.049" type="curve"/>
+      <point x="728.35" y="1253.625"/>
+      <point x="695.581" y="1262.876"/>
+      <point x="680.743" y="1262.876" type="curve"/>
+      <point x="669.112" y="1262.328"/>
+      <point x="658.5" y="1258.181"/>
+      <point x="651.367" y="1253.893" type="curve" smooth="yes"/>
+      <point x="605.203" y="1226.143"/>
+      <point x="640.93" y="1133.852"/>
+      <point x="574.835" y="1133.852" type="curve" smooth="yes"/>
+      <point x="557.877" y="1133.852"/>
+      <point x="529.817" y="1140.653"/>
+      <point x="468.346" y="1177.517" type="curve" smooth="yes"/>
+      <point x="372.961" y="1232.813"/>
+      <point x="320.473" y="1254.684"/>
+      <point x="252.644" y="1254.684" type="curve" smooth="yes"/>
+      <point x="108.505" y="1254.684"/>
+      <point x="35.443" y="1140.226"/>
+      <point x="26.964" y="982.53" type="curve"/>
+      <point x="35.443" y="931.33"/>
+      <point x="126.411" y="944.805"/>
+      <point x="130.651" y="977.573" type="curve" smooth="yes"/>
+      <point x="132.77" y="989.861"/>
+      <point x="136.983" y="999.61"/>
+      <point x="139.103" y="1011.898" type="curve"/>
+      <point x="153.94" y="1073.338"/>
+      <point x="167.856" y="1071.844"/>
+      <point x="189.053" y="1071.844" type="curve" smooth="yes"/>
+      <point x="208.13" y="1071.844"/>
+      <point x="219.211" y="1067.132"/>
+      <point x="295.519" y="1020.028" type="curve" smooth="yes"/>
+      <point x="376.067" y="972.924"/>
+      <point x="447.654" y="946.916"/>
+      <point x="509.125" y="946.916" type="curve" smooth="yes"/>
+      <point x="644.784" y="946.916"/>
+      <point x="736.911" y="1067.008"/>
+    </contour>
+  </outline>
+</glyph>

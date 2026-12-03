@@ -1,0 +1,21 @@
+[project]
+name = "et-book-variable-build"
+version = "1.0.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fontmake==3.12.2",
+    "fonttools[woff]==4.69.1",
+    "brotli==1.2.1",
+]
+
+[dependency-groups]
+proof = [
+    "fonttools[interpolatable]==4.69.1",
+    "numpy",
+    "scipy",
+]
+
+[[tool.uv.index]]
+name = "pypi"
+url = "https://pypi.org/simple"
+default = true

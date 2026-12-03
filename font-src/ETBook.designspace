@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="400" maximum="700" default="400"/>
+    <axis tag="opsz" name="Optical Size" minimum="12.375" maximum="36" default="15.75"/>
+  </axes>
+  <sources>
+    <source filename="ETBook-Regular.ufo" name="Regular" familyname="ET Book Variable" stylename="Regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Optical Size" xvalue="15.75"/>
+      </location>
+    </source>
+    <source filename="ETBook-Semibold.ufo" name="Semibold" familyname="ET Book Variable" stylename="Semibold">
+      <location>
+        <dimension name="Weight" xvalue="600"/>
+        <dimension name="Optical Size" xvalue="15.75"/>
+      </location>
+    </source>
+    <source filename="ETBook-Bold.ufo" name="Bold" familyname="ET Book Variable" stylename="Bold">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+        <dimension name="Optical Size" xvalue="15.75"/>
+      </location>
+    </source>
+    <source filename="ETBook-Regular.ufo" name="Regular Sidenote" familyname="ET Book Variable" stylename="Regular" layer="Sidenote">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Optical Size" xvalue="12.375"/>
+      </location>
+    </source>
+    <source filename="ETBook-Regular.ufo" name="Regular Heading" familyname="ET Book Variable" stylename="Regular" layer="Heading">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Optical Size" xvalue="36"/>
+      </location>
+    </source>
+    <source filename="ETBook-Semibold.ufo" name="Semibold Sidenote" familyname="ET Book Variable" stylename="Semibold" layer="Sidenote">
+      <location>
+        <dimension name="Weight" xvalue="600"/>
+        <dimension name="Optical Size" xvalue="12.375"/>
+      </location>
+    </source>
+    <source filename="ETBook-Semibold.ufo" name="Semibold Heading" familyname="ET Book Variable" stylename="Semibold" layer="Heading">
+      <location>
+        <dimension name="Weight" xvalue="600"/>
+        <dimension name="Optical Size" xvalue="36"/>
+      </location>
+    </source>
+    <source filename="ETBook-Bold.ufo" name="Bold Sidenote" familyname="ET Book Variable" stylename="Bold" layer="Sidenote">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+        <dimension name="Optical Size" xvalue="12.375"/>
+      </location>
+    </source>
+    <source filename="ETBook-Bold.ufo" name="Bold Heading" familyname="ET Book Variable" stylename="Bold" layer="Heading">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+        <dimension name="Optical Size" xvalue="36"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance name="ET Book Variable Regular" familyname="ET Book Variable" stylename="Regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Optical Size" xvalue="15.75"/>
+      </location>
+    </instance>
+    <instance name="ET Book Variable Semibold" familyname="ET Book Variable" stylename="Semibold">
+      <location>
+        <dimension name="Weight" xvalue="600"/>
+        <dimension name="Optical Size" xvalue="15.75"/>
+      </location>
+    </instance>
+    <instance name="ET Book Variable Bold" familyname="ET Book Variable" stylename="Bold">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+        <dimension name="Optical Size" xvalue="15.75"/>
+      </location>
+    </instance>
+    <instance name="ET Book Variable Note" familyname="ET Book Variable" stylename="Note">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Optical Size" xvalue="12.375"/>
+      </location>
+    </instance>
+    <instance name="ET Book Variable Title" familyname="ET Book Variable" stylename="Title">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Optical Size" xvalue="36"/>
+      </location>
+    </instance>
+    <instance name="ET Book Variable Note Semibold" familyname="ET Book Variable" stylename="Note Semibold">
+      <location>
+        <dimension name="Weight" xvalue="600"/>
+        <dimension name="Optical Size" xvalue="12.375"/>
+      </location>
+    </instance>
+    <instance name="ET Book Variable Title Semibold" familyname="ET Book Variable" stylename="Title Semibold">
+      <location>
+        <dimension name="Weight" xvalue="600"/>
+        <dimension name="Optical Size" xvalue="36"/>
+      </location>
+    </instance>
+    <instance name="ET Book Variable Note Bold" familyname="ET Book Variable" stylename="Note Bold">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+        <dimension name="Optical Size" xvalue="12.375"/>
+      </location>
+    </instance>
+    <instance name="ET Book Variable Title Bold" familyname="ET Book Variable" stylename="Title Bold">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+        <dimension name="Optical Size" xvalue="36"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>
