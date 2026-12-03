@@ -11,15 +11,14 @@ from fontTools.ttLib import TTFont, newTable
 from fontTools.ttLib.tables.ttProgram import Program
 
 SOURCE = Path(__file__).resolve().parent
-OUTPUT = SOURCE.parent / "et-book" / "et-book-variable"
+OUTPUT = SOURCE.parent / "fonts"
 
 
 def build_face(designspace, basename, italic):
-    OUTPUT.mkdir(exist_ok=True)
+    for directory in ("ttf", "woff2"):
+        (OUTPUT / directory).mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=OUTPUT) as staging:
-        ttf = Path(staging) / (
-            "ETBookVariable-Italic.ttf" if italic else f"{basename}.ttf"
-        )
+        ttf = Path(staging) / f"{basename}.ttf"
         subprocess.run(
             [
                 sys.executable,
@@ -94,7 +93,7 @@ def build_face(designspace, basename, italic):
         if italic:
             # The web font preserves Display Italic's line boxes. Desktop apps
             # expect the installed styles to share the family's default metrics.
-            with TTFont(OUTPUT / "et-book-variable.ttf") as roman:
+            with TTFont(OUTPUT / "ttf" / "ETBookVariable.ttf") as roman:
                 for table, fields in (
                     ("hhea", ("ascent", "descent")),
                     (
@@ -112,9 +111,9 @@ def build_face(designspace, basename, italic):
         font.save(ttf)
         font.close()
         for binary in (ttf, woff):
-            binary.replace(OUTPUT / binary.name)
+            binary.replace(OUTPUT / binary.suffix[1:] / binary.name)
 
 
 if __name__ == "__main__":
-    build_face("ETBook.designspace", "et-book-variable", italic=False)
-    build_face("ETBook-Italic.designspace", "et-book-variable-italic", italic=True)
+    build_face("ETBook.designspace", "ETBookVariable", italic=False)
+    build_face("ETBook-Italic.designspace", "ETBookVariable-Italic", italic=True)

@@ -79,7 +79,7 @@ uv run --project font-src --locked --group proof fonttools varLib.interpolatable
 ```
 
 The font build writes each installable TTF and WOFF2 into
-`et-book/et-book-variable/`. At the body optical setting the outline check measures both directions against
+`fonts/ttf/` and `fonts/woff2/`, respectively. At the body optical setting the outline check measures both directions against
 each original WOFF, checks every mapped advance, and allows ten design units
 (about 0.1 px at body size) for outline conversion. The old-style Regular
 comparison covers its ten figures. To verify the Bold Italic outlines
@@ -94,7 +94,7 @@ Examine both faces at 450, 500, 525, 550, and 650. The article uses 15 px note m
 21 px body text, and 48 px titles. Inspect them in both color schemes.
 
 FontBakery’s universal profile can be run with
-`uvx --from fontbakery==1.1.0 fontbakery check-universal et-book/et-book-variable/et-book-variable.ttf et-book/et-book-variable/ETBookVariable-Italic.ttf`.
+`uvx --from fontbakery==1.1.0 fontbakery check-universal fonts/ttf/ETBookVariable.ttf fonts/ttf/ETBookVariable-Italic.ttf`.
 The originals determine spacing, mathematical symbol widths and soft-hyphen
 coverage. The upright weight axis uses a linear coordinate map. These decisions account
 for the kerning, math widths, soft hyphen and optional `avar` advisories.

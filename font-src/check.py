@@ -12,7 +12,7 @@ from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont
 from scipy.spatial import cKDTree
 
-ASSETS = Path(__file__).resolve().parent.parent / "et-book"
+ASSETS = Path(__file__).resolve().parent.parent / "fonts"
 NOTE, BODY, TITLE = 12.375, 15.75, 36
 
 
@@ -64,8 +64,7 @@ def outline_distance(original, actual, original_name, actual_name, original_scal
 def check_reference(
     variable, weight, style, *, old_style_alternates=False, digits_only=False
 ):
-    stem = f"et-book-{style}"
-    with TTFont(ASSETS / stem / f"{stem}.woff") as reference:
+    with TTFont(ASSETS / "woff" / f"{style}.woff") as reference:
         instance = instantiateVariableFont(variable, {"wght": weight, "opsz": BODY})
         original, actual = reference.getGlyphSet(), instance.getGlyphSet()
         cmap = instance.getBestCmap()
@@ -177,25 +176,25 @@ def main():
         help="also compare with the original ETbb 1.057 OTFs in this directory",
     )
     args = parser.parse_args()
-    directory = ASSETS / "et-book-variable"
-    with TTFont(directory / "et-book-variable.woff2") as variable:
+    directory = ASSETS / "woff2"
+    with TTFont(directory / "ETBookVariable.woff2") as variable:
         check_axes(variable)
-        check_reference(variable, 400, "roman-line-figures")
+        check_reference(variable, 400, "ETBook-Lining")
         check_reference(
-            variable, 600, "semi-bold-old-style-figures", old_style_alternates=True
+            variable, 600, "ETBook-Semibold-OldStyle", old_style_alternates=True
         )
-        check_reference(variable, 700, "bold-line-figures")
+        check_reference(variable, 700, "ETBook-Bold-Lining")
         check_reference(
             variable,
             400,
-            "roman-old-style-figures",
+            "ETBook-OldStyle",
             digits_only=True,
             old_style_alternates=True,
         )
-    with TTFont(directory / "et-book-variable-italic.woff2") as italic:
+    with TTFont(directory / "ETBookVariable-Italic.woff2") as italic:
         check_axes(italic)
         assert italic["OS/2"].fsSelection & 1 and italic["head"].macStyle & 2
-        check_reference(italic, 400, "display-italic-old-style-figures")
+        check_reference(italic, 400, "ETBook-DisplayItalic-OldStyle")
         if args.etbb:
             check_etbb(italic, args.etbb)
 
